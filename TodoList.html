@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TO DO LIST</title>
+<link rel="stylesheet" href="too.css">
+<script src="doo.js" defer></script>
+</head>
+<body>
+<div class="container">
+
+  <header class="app-header">
+    <div class="title-icon">✓</div>
+    <div class="title-text">
+      <h1>TO DO <span>LIST</span></h1>
+      <p>PLAN IT. DO IT. COMPLETE IT.</p>
+    </div>
+  </header>
+
+  <!-- Create your own themes -->
+  <section class="card">
+    <h2>🎨 Create Your Own Theme</h2>
+
+    <label for="themeName">Theme name</label>
+    <div class="form-row">
+      <div>
+        <input id="themeName" type="text"
+          placeholder="e.g. Fitness, Work, Hobbies">
+      </div>
+      <div style="max-width:90px">
+        <input id="themeColor" type="color" value="#ff5555"
+          aria-label="Choose theme color">
+      </div>
+      <button id="addThemeBtn" type="button">+ Add Theme</button>
+    </div>
+
+    <p class="small-note">
+      Create any categories you want. Different people can organize their
+      tasks in their own way.
+    </p>
+
+    <div id="themeList" class="theme-list"></div>
+    <p id="themeMessage" class="message" role="alert"></p>
+  </section>
+
+  <!-- Add a task -->
+  <section class="card">
+    <h2>✍️ Add a New Task</h2>
+
+    <form id="taskForm">
+      <label for="taskInput">What do you need to do?</label>
+      <input id="taskInput" type="text"
+        placeholder="Write your task here..." autocomplete="off">
+
+      <label for="taskTheme">Choose a theme</label>
+      <select id="taskTheme"></select>
+
+      <label for="dueDate">Due date and time (optional)</label>
+      <input id="dueDate" type="datetime-local">
+
+      <button class="full-button" type="submit">+ Add Task</button>
+      <p id="taskMessage" class="message" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- Tasks -->
+  <section class="card">
+    <div class="filter-row">
+      <h2>📋 My Tasks</h2>
+      <select id="filterTheme" aria-label="Filter tasks by theme">
+        <option value="all">All themes</option>
+      </select>
+    </div>
+
+    <div id="counter" class="counter" style="margin-top:15px">
+      0 of 0 tasks done
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+  </section>
+</div>
+</body>
+</html>
