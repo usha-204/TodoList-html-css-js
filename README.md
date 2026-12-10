@@ -2,7 +2,7 @@
 
 A simple to-do list app I built to practice HTML, CSS and JavaScript.
 
-**Live demo:** https://usha-204.github.io/todo-list-app/
+**Live demo:** https://usha-204.github.io/todo-list-app/Todolist.html
 
 > This is a frontend-only student project. It runs entirely in the browser and has no backend or database.
 
@@ -19,10 +19,19 @@ A simple to-do list app I built to practice HTML, CSS and JavaScript.
 - CSS for the styling
 - JavaScript for the logic
 
+## Project files
+
+| File | What it does |
+|------|--------------|
+| `Todolist.html` | The page structure |
+| `too.css` | The styling |
+| `doo.js` | The to-do list logic |
+
 ## How to run it
 
 1. Download this repository.
-2. Open `index.html` in your browser.
+2. Keep all three files in the same folder.
+3. Open `Todolist.html` in your browser.
 
 ## What I learned
 
@@ -39,3 +48,5 @@ A simple to-do list app I built to practice HTML, CSS and JavaScript.
 ## Author
 
 Made by [usha-204](https://github.com/usha-204).
+
+
